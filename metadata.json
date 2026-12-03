@@ -1,0 +1,6 @@
+{
+  "name": "AI 尖塔 · Protocol Ascent",
+  "description": "非盈利同人肉鸽爬塔卡牌游戏：清剿暴乱AI，集结AI娘Skill，解锁多线结局与图鉴。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

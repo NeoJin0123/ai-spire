@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    --font-sans: "Plus Jakarta Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0b0e14;
+    color: #f1f5f9;
+    overflow-x: hidden;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes floatIdle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes hitShake {
+  0%, 100% {
+    transform: translateX(0px);
+  }
+  20% {
+    transform: translateX(-8px);
+  }
+  40% {
+    transform: translateX(8px);
+  }
+  60% {
+    transform: translateX(-5px);
+  }
+  80% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes lungeRight {
+  0% {
+    transform: translateX(0px);
+  }
+  35% {
+    transform: translateX(36px) scale(1.04);
+  }
+  100% {
+    transform: translateX(0px);
+  }
+}
+
+@keyframes lungeLeft {
+  0% {
+    transform: translateX(0px);
+  }
+  35% {
+    transform: translateX(-36px) scale(1.04);
+  }
+  100% {
+    transform: translateX(0px);
+  }
+}
+
+@keyframes entranceDrop {
+  0% {
+    opacity: 0;
+    transform: translateY(-22px) scale(1.08);
+    filter: brightness(1.35);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(3px) scale(1.02);
+    filter: brightness(1.1);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+    filter: brightness(1);
+  }
+}
+
+@keyframes defeatSlump {
+  0% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+    filter: saturate(1);
+  }
+  30% {
+    transform: translateX(-4px) translateY(2px) scale(0.99);
+    filter: saturate(0.75) brightness(0.95);
+  }
+  100% {
+    opacity: 0.72;
+    transform: translateY(8px) scale(0.95);
+    filter: saturate(0.45) brightness(0.85);
+  }
+}
+
+.animate-float-idle {
+  animation: floatIdle 3.2s ease-in-out infinite;
+}
+
+.animate-hit-shake {
+  animation: hitShake 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-lunge-right {
+  animation: lungeRight 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-lunge-left {
+  animation: lungeLeft 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-entrance-drop {
+  animation: entranceDrop 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-defeat-slump {
+  animation: defeatSlump 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-idle,
+  .animate-hit-shake,
+  .animate-lunge-right,
+  .animate-lunge-left,
+  .animate-entrance-drop,
+  .animate-defeat-slump {
+    animation: none !important;
+  }
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(245, 158, 11, 0.5) rgba(15, 23, 42, 0.55);
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.55);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(245, 158, 11, 0.45);
+  border-radius: 9999px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.72);
+}
