@@ -60,7 +60,7 @@ standalone/     已打包的离线版本
 
 ## 版权与声明
 
-角色形象来源于 Bilibili-zipzippipe 以及社区共创。本游戏不进行任何盈利活动。
+角色形象来源于 bilibili-zipzippipe 以及社区共创。本游戏不进行任何盈利活动。
 
 本项目是非盈利同人作品，与 OpenAI、Google、Anthropic、DeepSeek、阿里巴巴、月之暗面、xAI 等公司无隶属或授权关系。项目中出现的产品名称、角色名称及相关标识归各自权利人所有。
 
